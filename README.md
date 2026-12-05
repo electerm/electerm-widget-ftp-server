@@ -1,6 +1,6 @@
 # Local FTP Server — an electerm widget
 
-English | [中文](README_CN.md)
+English | [中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
 
 Share a folder over FTP for the devices that only speak FTP (old routers, embedded boxes, legacy tooling).
 

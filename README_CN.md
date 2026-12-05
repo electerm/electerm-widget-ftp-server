@@ -1,6 +1,6 @@
 # Local FTP Server — electerm 自定义 widget
 
-[English](README.md) | 中文
+[English](README.md) | 中文 · [Electerm 文档](https://docs.electerm.org)
 
 把一个目录通过 FTP 分享出去，方便老设备、路由器、嵌入式机器（只认 FTP 的那种）传文件。
 
